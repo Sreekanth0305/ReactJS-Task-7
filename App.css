@@ -1,0 +1,94 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial;
+}
+
+body{
+  background:linear-gradient(135deg,#667eea,#764ba2);
+  min-height:100vh;
+  display:flex;
+  justify-content:center;
+  align-items:center;
+}
+
+.app{
+  display:flex;
+  gap:40px;
+}
+
+/* FORM CARD */
+
+.form-container{
+  background:white;
+  padding:30px;
+  border-radius:15px;
+  width:420px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.form-container h2{
+  text-align:center;
+  margin-bottom:20px;
+} 
+
+/* FORM GRID */
+
+.form-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+}
+
+.form-grid input,
+.form-grid select,
+.form-grid textarea{
+  padding:10px;
+  border-radius:8px;
+  border:1px solid #ccc;
+}
+
+.form-grid textarea{
+  grid-column:span 2;
+  height:60px;
+} 
+
+/* DISPLAY CARD */
+
+.display-container{
+  background:white;
+  padding:20px;
+  border-radius:15px;
+  width:420px;
+  box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.display-container h2{
+  text-align:center;
+  margin-bottom:20px;
+} 
+
+/* DISPLAY GRID */
+
+.display-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:10px;
+}
+
+.display-grid p{
+  background:#f4f6ff;
+  padding:8px;
+  border-radius:6px;
+}
+
+.display-grid1 {
+   background:#f4f6ff;
+  padding:8px;
+  border-radius:6px;
+  margin-top: 10px;
+  
+  
+} 
+
